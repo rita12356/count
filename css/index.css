@@ -1,0 +1,134 @@
+.amount {
+    min-width: 100px;
+    display: inline-block;
+}
+
+.card {
+    display: block;
+    box-sizing: border-box;
+    width: 33%;
+    padding: 20px;
+    margin: 0 auto;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    text-align: center;
+
+}
+
+.card-img-top {
+    display: inline-block;
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+
+.btn {
+    width: 48px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #0d6efd;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #0b5ed7;
+    cursor: pointer;
+}
+
+.btn:active {
+    background-color: #0a58ca;
+}
+
+@media (min-width: 768px) and (max-width: 1200px) {
+.amount {
+        min-width: 40px;
+
+        display: inline-block;
+    }
+
+    .card {
+        display: block;
+        box-sizing: border-box;
+        width: 30%;
+        margin-left: 300px;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid #cccccc;
+        border-radius: 5px;
+        text-align: center;
+
+    }
+
+    .card-img-top {
+        display: block;
+        width: 100%;
+        max-width: 90px;
+        margin: auto;
+        padding: 20px;
+
+    }
+
+    .btn {
+        width: 60px;
+        padding: 10px;
+    
+        border: none;
+        border-radius: 5px;
+        color: white;
+        background-color: #0d6efd;
+        text-decoration: none;
+    }
+
+    
+}
+
+@media (max-width: 767px) {
+.amount {
+        min-width: 40px;
+        margin-right: 1px;
+        display: block;
+    }
+
+    .card-title{
+        font-size: 14px;
+    }
+
+    .card {
+        display: block;
+        box-sizing: border-box;
+        width: 45%;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid #cccccc;
+        border-radius: 5px;
+        text-align: center;
+
+    }
+
+    .card-img-top {
+        display: block;
+        width: 100%;
+        max-width: 55px;
+        margin: 0 auto;
+        padding: 20px;
+        
+    }
+
+    .btn {
+        width: 40px;
+        padding: 6px;
+        
+        border: none;
+        border-radius: 5px;
+        color: white;
+        background-color: #0d6efd;
+        text-decoration: none;
+    }
+
+   
+
+
+}
